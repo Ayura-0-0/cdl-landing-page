@@ -1,0 +1,2546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Responsive viewport and document metadata -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cambodian Debate League (CDL) | សម្ព័ន្ធជជែកដេញដោលកម្ពុជា</title>
+  <meta name="description" content="Official home landing page of the Cambodian Debate League (CDL), a youth-led non-profit organization founded in 2023 empowering young voices across Cambodia toward Cambodian Debate League Schools League 2027." />
+
+  <!-- Editorial & Khmer Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Serif+Khmer:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. BLUE, RED & WHITE DESIGN SYSTEM & TOKENS
+       ========================================================================== */
+    :root {
+      --blue-950: #061A33;
+      --blue-900: #0A3161;
+      --blue-800: #0F3D75;
+      --blue-700: #185299;
+      --blue-100: #EAF1FA;
+      --red-700: #A30B24;
+      --red-600: #C8102E;
+      --red-500: #DF1C3B;
+      --red-100: #FDECEF;
+      --white: #FFFFFF;
+      --surface-soft: #F7F9FC;
+      --surface-alt: #EFF4FA;
+      --ink-900: #0D1B2A;
+      --ink-700: #334863;
+      --ink-500: #5E718A;
+      --border-crisp: #DCE3EE;
+      --border-blue: rgba(10, 49, 97, 0.22);
+      --border-red: rgba(200, 16, 46, 0.28);
+
+      /* Delicate Romdul flower accent tokens */
+      --romdul-ivory: #FFFDF7;
+      --romdul-petal: #FFF3CC;
+      --romdul-gold: #D6A438;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-khmer-serif: 'Noto Serif Khmer', serif;
+      --font-khmer-sans: 'Noto Sans Khmer', sans-serif;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 9999px;
+
+      --shadow-sm: 0 4px 16px rgba(10, 49, 97, 0.06);
+      --shadow-md: 0 12px 30px rgba(10, 49, 97, 0.10);
+      --shadow-lg: 0 22px 50px rgba(6, 26, 51, 0.22);
+
+      --container-max: 1240px;
+      --transition: all 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--white);
+      color: var(--ink-900);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82em;
+      background: var(--blue-100);
+      color: var(--blue-900);
+      padding: 0.14rem 0.44rem;
+      border-radius: 5px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .khmer-serif {
+      font-family: var(--font-khmer-serif);
+      letter-spacing: 0;
+    }
+
+    .khmer-sans {
+      font-family: var(--font-khmer-sans);
+      letter-spacing: 0;
+    }
+
+    /* ==========================================================================
+       3. BLUE, RED & WHITE STRIPES & ROMDUL DIVIDERS
+       ========================================================================== */
+    .brw-stripe-bar {
+      height: 7px;
+      width: 100%;
+      background-image: linear-gradient(
+        90deg,
+        var(--blue-900) 0%,
+        var(--blue-900) 24%,
+        var(--white) 24%,
+        var(--white) 28%,
+        var(--red-600) 28%,
+        var(--red-600) 72%,
+        var(--white) 72%,
+        var(--white) 76%,
+        var(--blue-900) 76%,
+        var(--blue-900) 100%
+      );
+      border-bottom: 1px solid var(--border-crisp);
+    }
+
+    .brw-accent-line {
+      height: 3px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--blue-900), var(--red-600), var(--blue-900));
+    }
+
+    .romdul-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      max-width: 320px;
+      margin: 0 auto 1.15rem;
+    }
+
+    .romdul-divider::before,
+    .romdul-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-blue), transparent);
+    }
+
+    .section-padding {
+      padding: 5.25rem 0;
+      position: relative;
+    }
+
+    .section-soft {
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border-crisp);
+      border-bottom: 1px solid var(--border-crisp);
+    }
+
+    .section-header {
+      max-width: 780px;
+      margin-bottom: 3rem;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--red-600);
+      background: var(--red-100);
+      border: 1px solid var(--border-red);
+      padding: 0.4rem 0.95rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.95rem;
+    }
+
+    .eyebrow.blue {
+      color: var(--blue-900);
+      background: var(--blue-100);
+      border-color: var(--border-blue);
+    }
+
+    .eyebrow.on-dark {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--blue-900);
+      margin-bottom: 0.95rem;
+      letter-spacing: -0.015em;
+    }
+
+    .section-title.light {
+      color: var(--white);
+    }
+
+    .section-lead {
+      font-size: 1.04rem;
+      color: var(--ink-700);
+      line-height: 1.72;
+    }
+
+    .section-lead.light {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* ==========================================================================
+       4. BUTTONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.84rem 1.6rem;
+      border-radius: var(--radius-pill);
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1.5px solid transparent;
+    }
+
+    .btn-red {
+      background: var(--red-600);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(200, 16, 46, 0.25);
+    }
+
+    .btn-red:hover {
+      background: var(--red-700);
+      transform: translateY(-2px);
+    }
+
+    .btn-blue {
+      background: var(--blue-900);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(10, 49, 97, 0.22);
+    }
+
+    .btn-blue:hover {
+      background: var(--blue-800);
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--blue-900);
+      border-color: var(--white);
+      box-shadow: 0 8px 20px rgba(6, 26, 51, 0.16);
+    }
+
+    .btn-white:hover {
+      background: var(--blue-100);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background: rgba(255, 255, 255, 0.10);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline-white:hover {
+      background: rgba(255, 255, 255, 0.20);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-blue {
+      background: var(--white);
+      color: var(--blue-900);
+      border-color: var(--border-blue);
+    }
+
+    .btn-outline-blue:hover {
+      background: var(--blue-100);
+      border-color: var(--blue-900);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       5. 11 STYLED <img> PHOTO SLOTS WITH GRACEFUL FALLBACKS
+       ========================================================================== */
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(10, 49, 97, 0.94) 0%, rgba(15, 61, 117, 0.92) 62%, rgba(200, 16, 46, 0.88) 100%);
+      border: 1.5px solid var(--border-crisp);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .photo-frame.tall {
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+      transition: transform 0.4s ease;
+    }
+
+    .photo-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-fallback {
+      position: relative;
+      z-index: 1;
+      padding: 1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .photo-fallback-title {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .photo-fallback-file {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      background: var(--white);
+      color: var(--blue-900);
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+    }
+
+    .photo-caption-pill {
+      position: absolute;
+      bottom: 0.7rem;
+      left: 0.7rem;
+      right: 0.7rem;
+      z-index: 3;
+      background: rgba(6, 26, 51, 0.90);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.42rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .photo-caption-pill .pill-red {
+      background: var(--red-600);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.14rem 0.5rem;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+    }
+
+    /* ==========================================================================
+       6. HEADER & PURE-CSS MOBILE NAVIGATION
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-crisp);
+      box-shadow: 0 2px 12px rgba(10, 49, 97, 0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 80px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    /* Lectern + Microphone + Red/Blue Ribbon Emblem Slot */
+    .brand-lectern-wrap {
+      position: relative;
+      width: 68px;
+      height: 52px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1.5px solid var(--border-crisp);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      flex-shrink: 0;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-lectern-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .brand-lectern-svg {
+      display: none;
+      width: 100%;
+      height: 100%;
+    }
+
+    .brand-lectern-img[src=""] + .brand-lectern-svg,
+    .brand-lectern-wrap.use-svg .brand-lectern-img {
+      display: none;
+    }
+
+    .brand-lectern-wrap.use-svg .brand-lectern-svg {
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.12rem;
+      line-height: 1.12;
+      color: var(--blue-900);
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--red-600);
+      margin-top: 0.12rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--ink-700);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--red-600);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .nav-cta {
+      padding: 0.56rem 1.15rem;
+      font-size: 0.82rem;
+    }
+
+    #nav-toggle {
+      display: none;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 42px;
+      height: 42px;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-blue);
+      background: var(--white);
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background: var(--blue-900);
+      border-radius: 2px;
+    }
+
+    @media (max-width: 1120px) {
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 88px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.5rem 2rem 2rem;
+        gap: 1.15rem;
+        border-bottom: 2px solid var(--blue-900);
+        box-shadow: var(--shadow-md);
+        transform: translateY(-135%);
+        opacity: 0;
+        pointer-events: none;
+        transition: var(--transition);
+      }
+
+      #nav-toggle:checked ~ .nav-links {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .nav-actions .btn-outline-blue {
+        display: none;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .nav-actions .nav-cta {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       7. HERO SECTION (ROYAL BLUE, CRIMSON RED & CRISP WHITE)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(135deg, var(--blue-950) 0%, var(--blue-900) 58%, var(--blue-800) 100%);
+      color: var(--white);
+      padding: 4.5rem 0 6.25rem;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 88% 18%, rgba(200, 16, 46, 0.24), transparent 44%),
+        radial-gradient(circle at 12% 85%, rgba(255, 255, 255, 0.07), transparent 45%);
+      pointer-events: none;
+    }
+
+    .hero-romdul-watermark {
+      position: absolute;
+      right: -55px;
+      top: -45px;
+      width: 390px;
+      height: 390px;
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--white);
+      color: var(--blue-900);
+      padding: 0.44rem 1rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-badge .red-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red-600);
+    }
+
+    .hero-khmer-title {
+      font-family: var(--font-khmer-serif);
+      font-size: clamp(1.12rem, 1.9vw, 1.4rem);
+      color: var(--white);
+      margin-bottom: 0.45rem;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 4.5vw, 3.7rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title .highlight-red {
+      color: #FF6B81;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.90);
+      max-width: 590px;
+      margin-bottom: 1.9rem;
+      line-height: 1.72;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.20);
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-trust-strip strong {
+      color: var(--white);
+    }
+
+    .hero-collage {
+      background: var(--white);
+      color: var(--ink-900);
+      border: 2px solid var(--white);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      gap: 0.95rem;
+    }
+
+    .collage-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    .collage-footer {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-crisp);
+      border-left: 4px solid var(--red-600);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .collage-footer h3 {
+      font-family: var(--font-display);
+      font-size: 1.04rem;
+      color: var(--blue-900);
+      margin-bottom: 0.15rem;
+    }
+
+    .collage-footer p {
+      font-size: 0.8rem;
+      color: var(--ink-700);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .collage-top {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       8. CUMULATIVE METRICS STRIP
+       ========================================================================== */
+    .metrics-wrapper {
+      margin-top: -2.85rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      border: 1.5px solid var(--border-crisp);
+      border-top: 4px solid var(--red-600);
+      overflow: hidden;
+    }
+
+    .metric-item {
+      padding: 1.65rem 1.15rem;
+      text-align: center;
+      border-right: 1px solid var(--border-crisp);
+      transition: var(--transition);
+    }
+
+    .metric-item:last-child {
+      border-right: none;
+    }
+
+    .metric-item:hover {
+      background: var(--surface-soft);
+    }
+
+    .metric-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.48rem, 2.25vw, 1.95rem);
+      font-weight: 800;
+      color: var(--blue-900);
+      line-height: 1.15;
+      margin-bottom: 0.28rem;
+    }
+
+    .metric-value.red {
+      color: var(--red-600);
+    }
+
+    .metric-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-900);
+    }
+
+    .metric-sub {
+      font-size: 0.74rem;
+      color: var(--ink-500);
+      margin-top: 0.2rem;
+    }
+
+    @media (max-width: 980px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .metric-item {
+        border-bottom: 1px solid var(--border-crisp);
+      }
+      .metric-item:last-child {
+        grid-column: span 2;
+        border-bottom: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+      .metric-item:last-child {
+        grid-column: span 1;
+      }
+    }
+
+    /* ==========================================================================
+       9. THREE CORE MISSIONS & CHARITY IMPACT PANEL
+       ========================================================================== */
+    .missions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+      margin-bottom: 3.75rem;
+    }
+
+    .mission-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      padding: 2.1rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .mission-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-900);
+    }
+
+    .mission-num {
+      position: absolute;
+      top: 1.4rem;
+      right: 1.6rem;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.9rem;
+      color: var(--blue-100);
+    }
+
+    .mission-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.3rem;
+      background: var(--blue-900);
+      color: var(--white);
+    }
+
+    .mission-card:nth-child(2) .mission-icon {
+      background: var(--red-600);
+    }
+
+    .mission-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--blue-900);
+      margin-bottom: 0.65rem;
+    }
+
+    .mission-card p {
+      color: var(--ink-700);
+      font-size: 0.95rem;
+    }
+
+    .charity-impact-panel {
+      background: linear-gradient(135deg, var(--blue-950) 0%, var(--blue-900) 70%, var(--blue-800) 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2.65rem;
+      border: 1.5px solid var(--blue-800);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .charity-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-bottom: 1.9rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      margin-bottom: 1.9rem;
+    }
+
+    .charity-total-figure {
+      font-family: var(--font-display);
+      font-size: clamp(1.95rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.12;
+    }
+
+    .charity-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+    }
+
+    .charity-card {
+      background: var(--white);
+      color: var(--ink-900);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      border-top: 4px solid var(--red-600);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .charity-card:nth-child(even) {
+      border-top-color: var(--blue-900);
+    }
+
+    .charity-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .charity-season {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--red-600);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+
+    .charity-amount {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--blue-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .charity-org {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink-900);
+      margin-bottom: 0.35rem;
+    }
+
+    .charity-desc {
+      font-size: 0.83rem;
+      color: var(--ink-700);
+    }
+
+    @media (max-width: 980px) {
+      .missions-grid {
+        grid-template-columns: 1fr;
+      }
+      .charity-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .charity-grid {
+        grid-template-columns: 1fr;
+      }
+      .charity-impact-panel {
+        padding: 1.8rem;
+      }
+    }
+
+    /* ==========================================================================
+       10. PURE-CSS RADIO TABS FOR SEASONS 1–3 & SCHOOLS LEAGUE 2027
+       ========================================================================== */
+    .season-tabs-wrapper {
+      position: relative;
+    }
+
+    .season-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .season-tab-labels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1.9rem;
+    }
+
+    .season-tab-labels label {
+      cursor: pointer;
+      padding: 0.82rem 1.35rem;
+      border-radius: var(--radius-pill);
+      background: var(--white);
+      border: 1.5px solid var(--border-crisp);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--ink-700);
+      transition: var(--transition);
+    }
+
+    .season-tab-labels label:hover {
+      border-color: var(--blue-900);
+      color: var(--blue-900);
+    }
+
+    #tab-s1:checked ~ .season-tab-labels label[for="tab-s1"],
+    #tab-s2:checked ~ .season-tab-labels label[for="tab-s2"],
+    #tab-s3:checked ~ .season-tab-labels label[for="tab-s3"],
+    #tab-s2027:checked ~ .season-tab-labels label[for="tab-s2027"] {
+      background: var(--blue-900);
+      color: var(--white);
+      border-color: var(--blue-900);
+      box-shadow: 0 8px 20px rgba(10, 49, 97, 0.22);
+    }
+
+    .season-panel {
+      display: none;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2.4rem;
+      border: 1.5px solid var(--border-crisp);
+      box-shadow: var(--shadow-md);
+      animation: fadeTab 0.3s ease;
+    }
+
+    @keyframes fadeTab {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    #tab-s1:checked ~ .season-panels #panel-s1,
+    #tab-s2:checked ~ .season-panels #panel-s2,
+    #tab-s3:checked ~ .season-panels #panel-s3,
+    #tab-s2027:checked ~ .season-panels #panel-s2027 {
+      display: block;
+    }
+
+    .panel-top-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.15rem;
+      align-items: start;
+      padding-bottom: 1.9rem;
+      border-bottom: 1px solid var(--border-crisp);
+      margin-bottom: 1.9rem;
+    }
+
+    .panel-date {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--red-600);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      color: var(--blue-900);
+      margin-bottom: 0.8rem;
+    }
+
+    .panel-stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.1rem;
+    }
+
+    .stat-chip {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-crisp);
+      padding: 0.42rem 0.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--blue-900);
+    }
+
+    .sponsor-box {
+      background: var(--surface-soft);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      border: 1px solid var(--border-crisp);
+    }
+
+    .sponsor-box h4 {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue-900);
+      margin-bottom: 0.8rem;
+    }
+
+    .sponsor-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.48rem;
+    }
+
+    .sponsor-tag {
+      background: var(--white);
+      border: 1px solid var(--border-crisp);
+      padding: 0.42rem 0.78rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-900);
+    }
+
+    .sponsor-tag small {
+      color: var(--red-600);
+      font-weight: 700;
+      margin-right: 0.25rem;
+    }
+
+    .motion-banner {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--red-600);
+      padding: 1.1rem 1.3rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-bottom: 1.65rem;
+    }
+
+    .motion-banner-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red-600);
+      margin-bottom: 0.22rem;
+    }
+
+    .motion-banner-text {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--blue-900);
+      margin-bottom: 0.3rem;
+    }
+
+    .motion-banner-info {
+      font-size: 0.84rem;
+      color: var(--ink-700);
+      font-style: italic;
+    }
+
+    .winners-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.45rem;
+    }
+
+    .winner-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .winner-rank {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .winner-rank.champ {
+      color: var(--red-600);
+    }
+
+    .winner-rank.runner {
+      color: var(--blue-900);
+    }
+
+    .winner-team {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--blue-900);
+    }
+
+    .winner-speakers {
+      font-size: 0.85rem;
+      color: var(--ink-700);
+    }
+
+    @media (max-width: 900px) {
+      .panel-top-grid,
+      .winners-photo-grid {
+        grid-template-columns: 1fr;
+      }
+      .season-panel {
+        padding: 1.55rem;
+      }
+    }
+
+    /* ==========================================================================
+       11. INSTAGRAM & YOUTUBE MEDIA HIGHLIGHTS
+       ========================================================================== */
+    .media-section {
+      background: linear-gradient(135deg, var(--blue-950) 0%, var(--blue-900) 100%);
+      color: var(--white);
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.6rem;
+    }
+
+    .media-card {
+      background: var(--white);
+      color: var(--ink-900);
+      border: 1.5px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      padding: 1.3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    .media-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .media-platform-tag {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red-600);
+      margin-bottom: 0.3rem;
+    }
+
+    .media-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      color: var(--blue-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .media-card p {
+      font-size: 0.86rem;
+      color: var(--ink-700);
+    }
+
+    @media (max-width: 960px) {
+      .media-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       12. LEADERSHIP & STAFF + COLLAPSIBLE <details> 2027 PROPOSALS
+       ========================================================================== */
+    .staff-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.7rem;
+      margin-bottom: 3.25rem;
+    }
+
+    .staff-card {
+      background: var(--white);
+      border: 1.5px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      padding: 1.95rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .staff-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-900);
+    }
+
+    .staff-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue-900);
+      background: var(--blue-100);
+      padding: 0.3rem 0.75rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.85rem;
+    }
+
+    .staff-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.26rem;
+      color: var(--blue-900);
+      margin-bottom: 0.55rem;
+    }
+
+    .staff-card p {
+      font-size: 0.92rem;
+      color: var(--ink-700);
+    }
+
+    .proposals-wrapper {
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .proposals-list {
+      display: grid;
+      gap: 0.95rem;
+      margin-top: 1.4rem;
+    }
+
+    details.proposal-item {
+      background: var(--white);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.45rem;
+      transition: var(--transition);
+    }
+
+    details.proposal-item[open] {
+      border-color: var(--blue-900);
+      box-shadow: var(--shadow-sm);
+    }
+
+    details.proposal-item summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--blue-900);
+    }
+
+    details.proposal-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .summary-plus {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--blue-900);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-sans);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+
+    details.proposal-item[open] .summary-plus {
+      background: var(--red-600);
+      transform: rotate(45deg);
+    }
+
+    details.proposal-item p {
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-crisp);
+      font-size: 0.92rem;
+      color: var(--ink-700);
+    }
+
+    @media (max-width: 900px) {
+      .staff-grid {
+        grid-template-columns: 1fr;
+      }
+      .proposals-wrapper {
+        padding: 1.6rem;
+      }
+    }
+
+    /* ==========================================================================
+       13. SPONSORS & REGISTRATION SECTION
+       ========================================================================== */
+    .partners-strip {
+      padding: 3.5rem 0;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border-crisp);
+    }
+
+    .partners-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.7rem;
+      margin-top: 1.5rem;
+    }
+
+    .partner-pill {
+      padding: 0.62rem 1.2rem;
+      border-radius: var(--radius-pill);
+      background: var(--white);
+      border: 1px solid var(--border-crisp);
+      font-weight: 700;
+      font-size: 0.86rem;
+      color: var(--blue-900);
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, var(--blue-950) 0%, var(--blue-900) 72%, var(--blue-800) 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2.85rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.4rem;
+      align-items: center;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cta-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      background: var(--white);
+      color: var(--ink-900);
+      padding: 1.6rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-form input,
+    .cta-form select {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-crisp);
+      background: var(--surface-soft);
+      color: var(--ink-900);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .cta-box {
+        grid-template-columns: 1fr;
+        padding: 2rem;
+      }
+    }
+
+    /* ==========================================================================
+       14. FOOTER WITH LECTERN EMBLEM & LOCAL ASSET CHECKLIST
+       ========================================================================== */
+    .site-footer {
+      background: var(--surface-soft);
+      color: var(--ink-700);
+      padding: 3.75rem 0 2.5rem;
+      border-top: 1px solid var(--border-crisp);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.2rem;
+      padding-bottom: 2.35rem;
+      border-bottom: 1px solid var(--border-crisp);
+    }
+
+    .footer-col h4 {
+      color: var(--blue-900);
+      font-size: 0.84rem;
+      font-weight: 800;
+      margin-bottom: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.86rem;
+    }
+
+    .footer-col a:hover {
+      color: var(--red-600);
+    }
+
+    .asset-reference {
+      margin-top: 2.1rem;
+      background: var(--white);
+      border: 1.5px dashed var(--border-blue);
+      border-radius: var(--radius-md);
+      padding: 1.3rem 1.55rem;
+    }
+
+    .asset-reference h5 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue-900);
+      margin-bottom: 0.35rem;
+    }
+
+    .asset-reference p {
+      font-size: 0.82rem;
+      color: var(--ink-700);
+      margin-bottom: 0.8rem;
+    }
+
+    .asset-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 0.42rem 1rem;
+      list-style: none;
+      font-size: 0.78rem;
+    }
+
+    .footer-bottom {
+      padding-top: 1.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--ink-500);
+    }
+
+    @media (max-width: 860px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Blue, Red & White Ribbon -->
+  <div class="brw-stripe-bar" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       HEADER & NAVIGATION
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Cambodian Debate League Home">
+        <div class="brand-lectern-wrap" aria-hidden="true">
+          <!-- Debate Lectern + Microphone + Red/Blue Ribbon Emblem Slot (images/cdl-lectern-logo.png) with SVG Fallback -->
+          <img
+            src="images/cdl-lectern-logo.png"
+            alt="Cambodian Debate League Lectern and Ribbon Logo"
+            class="brand-lectern-img"
+            onerror="this.parentElement.classList.add('use-svg')"
+          />
+          <svg class="brand-lectern-svg" viewBox="0 0 96 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Microphone & Stand above Lectern -->
+            <path d="M35 29L32 15" stroke="#0A3161" stroke-width="2.4" stroke-linecap="round" />
+            <ellipse cx="30" cy="11.5" rx="6.2" ry="3.8" transform="rotate(-24 30 11.5)" fill="#0A3161" />
+            <!-- Tilted Blue & Red Debate Lectern -->
+            <polygon points="10,27 72,22 65,45 17,49" fill="#0A3161" />
+            <polygon points="12,33 70,28 67,40 15,44" fill="#C8102E" />
+            <line x1="12" y1="33" x2="70" y2="28" stroke="#FFFFFF" stroke-width="1.4" />
+            <line x1="15" y1="44" x2="67" y2="40" stroke="#FFFFFF" stroke-width="1.4" />
+            <!-- Tiny Emblem Accent at Top-Right of Lectern -->
+            <polygon points="62,25.5 66,25 64,29" fill="#FFFFFF" />
+            <!-- Folded Red & Blue Ribbon Below Lectern -->
+            <polygon points="27,48.5 56,46 53,54 29,56" fill="#C8102E" />
+            <polygon points="28,56 44,54.5 26,62" fill="#0A3161" />
+            <polygon points="28,56 44,54.5 46,59" fill="#C8102E" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Cambodian Debate League</span>
+          <span class="brand-sub khmer-sans">សម្ព័ន្ធជជែកដេញដោលកម្ពុជា • Est. 2023</span>
+        </div>
+      </a>
+
+      <!-- Pure-CSS Mobile Toggle -->
+      <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="hamburger" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#missions">Missions &amp; Charity</a></li>
+        <li><a href="#track-record">Track Record</a></li>
+        <li><a href="#media">Media &amp; Reels</a></li>
+        <li><a href="#team-vision">Team &amp; 2027</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#media" class="btn btn-outline-blue nav-cta">Watch Finals</a>
+        <a href="#register" class="btn btn-red nav-cta">Schools League 2027</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section class="hero">
+      <!-- Delicate Khmer Romdul Flower Accent -->
+      <svg class="hero-romdul-watermark" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M100 14C117 46 126 65 100 92C74 65 83 46 100 14Z" fill="#FFFDF7" />
+        <path d="M178 68C150 93 132 106 105 92C119 62 141 58 178 68Z" fill="#FFF3CC" />
+        <path d="M148 164C121 142 107 125 111 95C140 101 152 123 148 164Z" fill="#FFFDF7" />
+        <path d="M52 164C48 123 60 101 89 95C93 125 79 142 52 164Z" fill="#FFF3CC" />
+        <path d="M22 68C59 58 81 62 95 92C68 106 50 93 22 68Z" fill="#FFFDF7" />
+        <circle cx="100" cy="95" r="16" fill="#D6A438" />
+      </svg>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="red-dot" aria-hidden="true"></span>
+            <span>Youth-Led Non-Profit • Founded 2023 • Schools League 2027</span>
+          </div>
+
+          <div class="hero-khmer-title khmer-serif">សម្ព័ន្ធជជែកដេញដោលកម្ពុជា</div>
+          <h1 class="hero-title">
+            Empowering Young Voices Across <span class="highlight-red">Cambodia</span> Through Debate.
+          </h1>
+          <p class="hero-subtitle">
+            Founded in 2023, the Cambodian Debate League (CDL) is a youth-led, non-profit organization hosting debate competitions that empower young voices across Cambodia. Having operated close to three years and hosted 3 large debate tournaments, we aim to improve the debating community in Cambodia while making it accessible—toward <strong>Cambodian Debate League Schools League 2027</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#register" class="btn btn-red">Join Schools League 2027 &rarr;</a>
+            <a href="#track-record" class="btn btn-outline-white">Explore Seasons 1–3</a>
+          </div>
+
+          <div class="hero-trust-strip">
+            <span><strong>3 Large Tournaments</strong> Hosted</span>
+            <span>•</span>
+            <span><strong>8,800,000+ ៛</strong> Donated</span>
+            <span>•</span>
+            <span><strong>$12,200 USD</strong> in Debate Scholarships</span>
+          </div>
+        </div>
+
+        <!-- Hero Photo Collage (2 of 11 <img> slots) -->
+        <aside class="hero-collage" aria-label="CDL Event Highlights">
+          <div class="collage-top">
+            <div class="photo-frame tall">
+              <img src="images/hero-debate-prep.jpg" alt="CDL debaters preparing arguments during tournament rounds" />
+              <div class="photo-fallback">
+                <span class="photo-fallback-title">CDL Tournament Prep</span>
+                <span class="photo-fallback-file">images/hero-debate-prep.jpg</span>
+              </div>
+              <div class="photo-caption-pill">
+                <span>Debate Prep</span>
+                <span class="pill-red">CDL Circuit</span>
+              </div>
+            </div>
+
+            <div class="photo-frame tall">
+              <img src="images/s2-champions.jpg" alt="Team Betty — Champion of CDL School Debate Championship Season 2" />
+              <div class="photo-fallback">
+                <span class="photo-fallback-title">Team Betty • S2 Champion</span>
+                <span class="photo-fallback-file">images/s2-champions.jpg</span>
+              </div>
+              <div class="photo-caption-pill">
+                <span>Team Betty</span>
+                <span class="pill-red">S2 Champion</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="collage-footer">
+            <div>
+              <h3>Cambodian Debate League Schools League 2027</h3>
+              <p>Expanding accessible inter-school debate across Cambodia.</p>
+            </div>
+            <a href="#team-vision" class="btn btn-blue" style="padding: 0.55rem 1rem; font-size: 0.8rem; white-space: nowrap;">
+              2027 Proposals
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CUMULATIVE METRICS STRIP
+         ====================================================================== -->
+    <div class="container metrics-wrapper">
+      <section class="metrics-grid" aria-label="Cumulative CDL Statistics">
+        <div class="metric-item">
+          <div class="metric-value">246</div>
+          <div class="metric-label">Debaters</div>
+          <div class="metric-sub">66 (S1) • 66 (S2) • 114 (S3)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">65</div>
+          <div class="metric-label">Judges</div>
+          <div class="metric-sub">Incl. Malaysia &amp; Philippines</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">110</div>
+          <div class="metric-label">Volunteers</div>
+          <div class="metric-sub">50 (S1) • 30 (S2) • 30 (S3)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value red">8,800,000+ ៛</div>
+          <div class="metric-label">KHR Donated</div>
+          <div class="metric-sub">3 Seasons • 4 Charity Trips</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">$12,200 USD</div>
+          <div class="metric-label">Debate Scholarships</div>
+          <div class="metric-sub">Season 3 Scholarship Milestone</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================================================================
+         THREE CORE MISSIONS & CHARITY IMPACT
+         ====================================================================== -->
+    <section id="missions" class="section-padding">
+      <div class="container">
+        <div class="section-header center">
+          <div class="romdul-divider" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+              <path d="M32 6C37 16 40 22 32 30C24 22 27 16 32 6Z" fill="#FFFDF7" stroke="#0A3161" stroke-width="2" />
+              <path d="M54 22C46 29 41 33 33 29C37 20 43 19 54 22Z" fill="#FFF3CC" stroke="#0A3161" stroke-width="2" />
+              <path d="M46 50C38 44 34 39 35 30C44 32 47 38 46 50Z" fill="#FFFDF7" stroke="#0A3161" stroke-width="2" />
+              <path d="M18 50C17 38 20 32 29 30C30 39 26 44 18 50Z" fill="#FFF3CC" stroke="#0A3161" stroke-width="2" />
+              <path d="M10 22C21 19 27 20 31 29C23 33 18 29 10 22Z" fill="#FFFDF7" stroke="#0A3161" stroke-width="2" />
+              <circle cx="32" cy="31" r="5.5" fill="#C8102E" />
+            </svg>
+          </div>
+          <span class="eyebrow">What is CDL? • Missions</span>
+          <h2 class="section-title">Three Core Missions</h2>
+          <p class="section-lead">
+            Improving the debating community in Cambodia while making it accessible through youth empowerment, global connection, and charity.
+          </p>
+        </div>
+
+        <div class="missions-grid">
+          <article class="mission-card">
+            <span class="mission-num">01</span>
+            <div class="mission-icon">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
+                <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" />
+              </svg>
+            </div>
+            <h3>Empowering Youth</h3>
+            <p>
+              Empowering youth through debate, critical thinking, and effective communication.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">02</span>
+            <div class="mission-icon">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12H22M12 2C14.5 4.8 16 8.3 16 12C16 15.7 14.5 19.2 12 22C9.5 19.2 8 15.7 8 12C8 8.3 9.5 4.8 12 2Z" />
+              </svg>
+            </div>
+            <h3>Regional &amp; International Platforms</h3>
+            <p>
+              Providing opportunities for Cambodian students to connect with regional and international debate platforms and having international trainers part of the team.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">03</span>
+            <div class="mission-icon" style="background: var(--blue-900);">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3>Giving Back to Society</h3>
+            <p>
+              Giving back to society by fundraising for charities and supporting underprivileged communities.
+            </p>
+          </article>
+        </div>
+
+        <!-- Charity Trips Panel -->
+        <div class="charity-impact-panel">
+          <div class="charity-header-row">
+            <div>
+              <span class="eyebrow on-dark" style="margin-bottom: 0.5rem;">Charity Trips • 3 Seasons, 4 Donations</span>
+              <div class="charity-total-figure">Over 8,800,000 ៛ Donated</div>
+            </div>
+            <p style="max-width: 470px; font-size: 0.94rem; color: rgba(255, 255, 255, 0.90);">
+              Throughout the 3 seasons, CDL completed <strong>4 donations</strong>—and during <strong>Season 2</strong>, we were able to donate to <strong>two locations</strong>!
+            </p>
+          </div>
+
+          <div class="charity-grid">
+            <article class="charity-card">
+              <div class="charity-season">Season 1 • Dec 2023</div>
+              <div class="charity-amount">2,200,000 ៛</div>
+              <div class="charity-org">Kantha Bopha Children’s Hospital</div>
+              <p class="charity-desc">Raised during CDL Open Season 1 (Dec 2nd–3rd, 2023).</p>
+            </article>
+
+            <article class="charity-card">
+              <div class="charity-season">Season 2 • Jun 2024</div>
+              <div class="charity-amount">2,200,000 ៛</div>
+              <div class="charity-org">KCDI</div>
+              <p class="charity-desc">Raised during CDL School Debate Championship S2.</p>
+            </article>
+
+            <article class="charity-card">
+              <div class="charity-season">Season 2 • Jun 2024</div>
+              <div class="charity-amount">2,200,000 ៛</div>
+              <div class="charity-org">Coconut School</div>
+              <p class="charity-desc">Raised during CDL School Debate Championship S2.</p>
+            </article>
+
+            <article class="charity-card">
+              <div class="charity-season">Season 3 • Dec 2024</div>
+              <div class="charity-amount">2,200,000 ៛</div>
+              <div class="charity-org">The Rabbit School</div>
+              <p class="charity-desc">Raised during CDL Open Season 3 (Dec 21st–22nd, 2024).</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="brw-accent-line" aria-hidden="true"></div>
+
+    <!-- ======================================================================
+         PURE-CSS RADIO TABS: SEASON 1, SEASON 2, SEASON 3 & SCHOOLS LEAGUE 2027
+         ====================================================================== -->
+    <section id="track-record" class="section-padding section-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow blue">Our Track Record &amp; Finals</span>
+          <h2 class="section-title">Tournaments, Motions &amp; Finalists</h2>
+          <p class="section-lead">
+            Select a tab to inspect CDL Open Season 1, CDL School Debate Championship S2, CDL Open Season 3, and Cambodian Debate League Schools League 2027.
+          </p>
+        </div>
+
+        <div class="season-tabs-wrapper">
+          <input type="radio" name="cdl-season" id="tab-s1" class="season-radio" checked />
+          <input type="radio" name="cdl-season" id="tab-s2" class="season-radio" />
+          <input type="radio" name="cdl-season" id="tab-s3" class="season-radio" />
+          <input type="radio" name="cdl-season" id="tab-s2027" class="season-radio" />
+
+          <div class="season-tab-labels" role="tablist">
+            <label for="tab-s1" role="tab">Season 1 • Open (Dec 2–3, 2023)</label>
+            <label for="tab-s2" role="tab">Season 2 • Schools (Jun 2 &amp; 9, 2024)</label>
+            <label for="tab-s3" role="tab">Season 3 • Open (Dec 21–22, 2024)</label>
+            <label for="tab-s2027" role="tab">Schools League 2027</label>
+          </div>
+
+          <div class="season-panels">
+            <!-- SEASON 1 -->
+            <article id="panel-s1" class="season-panel">
+              <div class="panel-top-grid">
+                <div>
+                  <span class="panel-date">December 2nd–3rd, 2023</span>
+                  <h3 class="panel-title">CDL Open Season 1</h3>
+                  <p style="color: var(--ink-700);">
+                    Launched CDL’s inaugural Open tournament, bringing together young debaters while raising <strong>2,200,000 KHR</strong> for <strong>Kantha Bopha Children’s Hospital</strong>.
+                  </p>
+                  <div class="panel-stats-row">
+                    <span class="stat-chip">66 Debaters</span>
+                    <span class="stat-chip">25 Judges</span>
+                    <span class="stat-chip">50 Volunteers</span>
+                    <span class="stat-chip">2,200,000 KHR</span>
+                  </div>
+                </div>
+
+                <div class="sponsor-box">
+                  <h4>Season 1 Partners</h4>
+                  <div class="sponsor-tags">
+                    <span class="sponsor-tag"><small>Emerald Sponsor</small> ZJTL</span>
+                    <span class="sponsor-tag"><small>Venue Sponsor</small> VERSIT</span>
+                    <span class="sponsor-tag"><small>Media Sponsor</small> <span class="khmer-sans">នគរវត្ត</span></span>
+                    <span class="sponsor-tag"><small>Media Sponsor</small> The Cambodia China Times <span class="khmer-sans">東中時報</span></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="motion-banner">
+                <div class="motion-banner-label">Season 1 Finals • Motion</div>
+                <div class="motion-banner-text">“THS the use of Khmerglish.”</div>
+                <div class="motion-banner-info">
+                  Khmerglish is the mixed usage of both Khmer and English interchangeably during the course of a conversation, which may include the usage of romanized Khmer spelling when used to write words in text, or using common English words like “you” or “me” within a sentence to substitute the Khmer equivalent when conversing orally.
+                </div>
+              </div>
+
+              <div class="winners-photo-grid">
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s1-champions.jpg" alt="Season 1 Champions porangporang linos" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">Season 1 Champions</span>
+                      <span class="photo-fallback-file">images/s1-champions.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>porangporang linos</span>
+                      <span class="pill-red">Champions</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank champ">Season 1 Finals • Champions</span>
+                    <div class="winner-team">porangporang linos</div>
+                    <div class="winner-speakers">Tith Saraknita, Ly Meyhoa, Kok Phu Louis</div>
+                  </div>
+                </div>
+
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s1-runnerup.jpg" alt="Season 1 Runner-up Stunseed" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">Season 1 Runner-Up</span>
+                      <span class="photo-fallback-file">images/s1-runnerup.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>Stunseed</span>
+                      <span class="pill-red">Runner-Up</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank runner">Season 1 Finals • Runner-Up</span>
+                    <div class="winner-team">Stunseed</div>
+                    <div class="winner-speakers">Bun Iwin, Hor Heng Serey Socheata, Lean Vong Viseth</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- SEASON 2 -->
+            <article id="panel-s2" class="season-panel">
+              <div class="panel-top-grid">
+                <div>
+                  <span class="panel-date">June 2nd, 9th, 2024</span>
+                  <h3 class="panel-title">CDL School Debate Championship S2</h3>
+                  <p style="color: var(--ink-700);">
+                    Expanded CDL’s inter-school competitions through the <strong>World Schools Debating Championships</strong> format, raising <strong>2,200,000 KHR</strong> to <strong>KCDI</strong> and <strong>Coconut School</strong>, respectively.
+                  </p>
+                  <div class="panel-stats-row">
+                    <span class="stat-chip">66 Debaters</span>
+                    <span class="stat-chip">20 Judges</span>
+                    <span class="stat-chip">30 Volunteers</span>
+                    <span class="stat-chip">WSDC Format</span>
+                  </div>
+                </div>
+
+                <div class="sponsor-box">
+                  <h4>Season 2 Partners</h4>
+                  <div class="sponsor-tags">
+                    <span class="sponsor-tag"><small>Emerald Sponsor</small> ALIS</span>
+                    <span class="sponsor-tag"><small>Gold Sponsor</small> NextGen</span>
+                    <span class="sponsor-tag"><small>Silver Sponsor</small> AUPP HIGH</span>
+                    <span class="sponsor-tag"><small>Silver Sponsor</small> FOXCROFT</span>
+                    <span class="sponsor-tag"><small>Silver Sponsor</small> FUNAN LAW OFFICE</span>
+                    <span class="sponsor-tag"><small>Venue Sponsor</small> Funan Law Office</span>
+                    <span class="sponsor-tag"><small>Media Sponsor</small> The Cambodia China Times</span>
+                    <span class="sponsor-tag"><small>In-Kind Sponsor</small> CDL Schools Debate</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="motion-banner">
+                <div class="motion-banner-label">Season 2 Finals • Motion</div>
+                <div class="motion-banner-text">“THBT the discovery of a means to stopping the aging process would be harmful to society.”</div>
+                <div class="motion-banner-info">
+                  “Stopping the aging process” means that the bodies would stop aging after the age of X. Not that they will stop death.
+                </div>
+              </div>
+
+              <div class="winners-photo-grid">
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s2-champions.jpg" alt="Season 2 Champion Team Betty" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">Season 2 Champion</span>
+                      <span class="photo-fallback-file">images/s2-champions.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>Team Betty</span>
+                      <span class="pill-red">Champion</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank champ">Season 2 Finals • Champion</span>
+                    <div class="winner-team">Team Betty</div>
+                    <div class="winner-speakers">Cambodian Debate League Schools Debate Champion</div>
+                  </div>
+                </div>
+
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s2-runnerup.jpg" alt="Season 2 First Runner-up Team Floppers" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">Season 2 First Runner-Up</span>
+                      <span class="photo-fallback-file">images/s2-runnerup.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>Team Floppers</span>
+                      <span class="pill-red">First Runner-Up</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank runner">Season 2 Finals • First Runner-Up</span>
+                    <div class="winner-team">Team Floppers</div>
+                    <div class="winner-speakers">Ear Kimyong, Tonik Sirico, Ngov Engsiem, Chhy Yong Soeung, Kea Chhorita, Say Khesaranya</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- SEASON 3 -->
+            <article id="panel-s3" class="season-panel">
+              <div class="panel-top-grid">
+                <div>
+                  <span class="panel-date">December 21st–22nd, 2024</span>
+                  <h3 class="panel-title">CDL Open Season 3</h3>
+                  <p style="color: var(--ink-700);">
+                    Reached a major milestone with our largest participant pool to date, and brought two international judges to Cambodia from <strong>Malaysia</strong> and <strong>Philippines</strong>. Raised <strong>2,200,000 KHR</strong> for <strong>The Rabbit School</strong>. Provided <strong>12,200 USD</strong> of Debate Scholarships.
+                  </p>
+                  <div class="panel-stats-row">
+                    <span class="stat-chip">114 Debaters</span>
+                    <span class="stat-chip">20 Judges (Malaysia &amp; Philippines)</span>
+                    <span class="stat-chip">30 Volunteers</span>
+                    <span class="stat-chip">$12,200 USD Scholarships</span>
+                  </div>
+                </div>
+
+                <div class="sponsor-box">
+                  <h4>Season 3 Partners</h4>
+                  <div class="sponsor-tags">
+                    <span class="sponsor-tag"><small>Funded &amp; Supported</small> SpringBoard Education</span>
+                    <span class="sponsor-tag"><small>Funded &amp; Supported</small> SocioLogic</span>
+                    <span class="sponsor-tag"><small>Venue Sponsor</small> Manulife</span>
+                    <span class="sponsor-tag"><small>Venue Sponsor</small> SEED</span>
+                    <span class="sponsor-tag"><small>Venue Sponsor</small> KIMNIT</span>
+                    <span class="sponsor-tag"><small>Media Sponsors</small> CDL Media</span>
+                    <span class="sponsor-tag"><small>In-Kind Sponsor</small> CDL Partners</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Season 3 Novice Finals -->
+              <div class="motion-banner">
+                <div class="motion-banner-label">Season 3 • Novice Finals</div>
+                <div class="motion-banner-text">“Assuming feasibility, this house believe that humans should be allowed to buy and sell years of their natural lifespan.”</div>
+              </div>
+
+              <div class="winners-photo-grid" style="margin-bottom: 2.15rem;">
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s3-novice-champions.jpg" alt="Season 3 Novice Champions ALIS The Sauce PT2" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">S3 Novice Champions</span>
+                      <span class="photo-fallback-file">images/s3-novice-champions.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>ALIS The Sauce PT2</span>
+                      <span class="pill-red">100% Scholarship</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank champ">Season 3 Novice Finals • Champions (100% Scholarship)</span>
+                    <div class="winner-team">ALIS The Sauce PT2</div>
+                    <div class="winner-speakers">100% Debate Scholarship Winners</div>
+                  </div>
+                </div>
+
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s3-novice-runnerup.jpg" alt="Season 3 Novice Runner-Ups NGS All - Thanks Beyonce" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">S3 Novice Runner-Ups</span>
+                      <span class="photo-fallback-file">images/s3-novice-runnerup.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>NGS All - Thanks Beyonce</span>
+                      <span class="pill-red">80% Scholarship</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank runner">Season 3 Novice Finals • Runner-Ups (80% Scholarship)</span>
+                    <div class="winner-team">NGS All - Thanks Beyonce</div>
+                    <div class="winner-speakers">Asean Meas, Ratanak Serei Someth, Oudomvitou Sok</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Season 3 Open Finals -->
+              <div class="motion-banner">
+                <div class="motion-banner-label">Season 3 • Open Finals</div>
+                <div class="motion-banner-text">“THBT the AI race between corporations does more harm than good.”</div>
+              </div>
+
+              <div class="winners-photo-grid">
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s3-open-champions.jpg" alt="Season 3 Open Champions THE BLUE PRINT" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">S3 Open Champions</span>
+                      <span class="photo-fallback-file">images/s3-open-champions.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>THE BLUE PRINT</span>
+                      <span class="pill-red">100% Scholarship</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank champ">Season 3 Open Finals • Champions (100% Scholarship)</span>
+                    <div class="winner-team">THE BLUE PRINT</div>
+                    <div class="winner-speakers">Manita Nol, Angelica La, Panharatn Sokhorn</div>
+                  </div>
+                </div>
+
+                <div class="winner-card">
+                  <div class="photo-frame">
+                    <img src="images/s3-open-runnerup.jpg" alt="Season 3 Open Runner-Ups AUPP Capycoons" />
+                    <div class="photo-fallback">
+                      <span class="photo-fallback-title">S3 Open Runner-Ups</span>
+                      <span class="photo-fallback-file">images/s3-open-runnerup.jpg</span>
+                    </div>
+                    <div class="photo-caption-pill">
+                      <span>AUPP Capycoons</span>
+                      <span class="pill-red">80% Scholarship</span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="winner-rank runner">Season 3 Open Finals • Runner-Ups (80% Scholarship)</span>
+                    <div class="winner-team">AUPP Capycoons</div>
+                    <div class="winner-speakers">Copong Try, Sadhuvihari Sou, Keangbou Kang, Bunchhay Suon, Sokkheang Heng, Tyvirakpoung Piseth</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- SCHOOLS LEAGUE 2027 -->
+            <article id="panel-s2027" class="season-panel">
+              <div class="panel-top-grid" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+                <div>
+                  <span class="panel-date">Upcoming Circuit • 2027</span>
+                  <h3 class="panel-title">Cambodian Debate League Schools League 2027</h3>
+                  <p style="color: var(--ink-700);">
+                    Continuing CDL’s mission as a youth-led non-profit founded in 2023, <strong>Cambodian Debate League Schools League 2027</strong> expands inter-school debate across Cambodia with international trainers, scholarships, and charity fundraising.
+                  </p>
+                  <div class="panel-stats-row">
+                    <span class="stat-chip">Schools League 2027</span>
+                    <span class="stat-chip">Youth-Led Non-Profit</span>
+                    <span class="stat-chip">International Trainers</span>
+                  </div>
+                </div>
+
+                <div class="sponsor-box">
+                  <h4>2027 League Pillars</h4>
+                  <div class="sponsor-tags">
+                    <span class="sponsor-tag"><small>01</small> School Debating Access</span>
+                    <span class="sponsor-tag"><small>02</small> International Trainers</span>
+                    <span class="sponsor-tag"><small>03</small> Debate Scholarships</span>
+                    <span class="sponsor-tag"><small>04</small> Charity Fundraising</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         INSTAGRAM & YOUTUBE MEDIA HIGHLIGHTS (3 of 11 <img> slots)
+         ====================================================================== -->
+    <section id="media" class="section-padding media-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow on-dark">Instagram &amp; YouTube Highlights</span>
+          <h2 class="section-title light">CDL Video &amp; Social Media</h2>
+          <p class="section-lead light">
+            Featuring Open Season 3 Open Finals on YouTube and Safety Slide, S2 Finals, S1 Finals, and S3 Opening Speeches from <code>cambodiandebateleague</code> on Instagram.
+          </p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <div>
+              <div class="photo-frame" style="margin-bottom: 1rem;">
+                <img src="images/s3-youtube-finals.jpg" alt="Cambodian Debate League Open Season 3 Open Finals on YouTube" />
+                <div class="photo-fallback">
+                  <span class="photo-fallback-title">S3 Open Finals</span>
+                  <span class="photo-fallback-file">images/s3-youtube-finals.jpg</span>
+                </div>
+                <div class="photo-caption-pill">
+                  <span>S3 Open Finals</span>
+                  <span class="pill-red">YouTube</span>
+                </div>
+              </div>
+              <div class="media-platform-tag">YouTube • Cambodian Debate League</div>
+              <h3>Cambodian Debate League Open Season 3 Open Finals</h3>
+              <p>Watch Open Season 3 Open Finals featuring Cambodian Debate League debaters and adjudicators.</p>
+            </div>
+            <a href="https://www.youtube.com/results?search_query=Cambodian+Debate+League+Open+Season+3+Open+Finals" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="align-self: flex-start;">
+              Watch on YouTube &nearr;
+            </a>
+          </article>
+
+          <article class="media-card">
+            <div>
+              <div class="photo-frame" style="margin-bottom: 1rem;">
+                <img src="images/s3-opening-speech.jpg" alt="S3 Opening Speeches and Safety Slide on Instagram" />
+                <div class="photo-fallback">
+                  <span class="photo-fallback-title">S3 Opening Speeches</span>
+                  <span class="photo-fallback-file">images/s3-opening-speech.jpg</span>
+                </div>
+                <div class="photo-caption-pill">
+                  <span>S3 Opening Speeches • Safety Slide</span>
+                  <span class="pill-red">Instagram</span>
+                </div>
+              </div>
+              <div class="media-platform-tag">Instagram • cambodiandebateleague</div>
+              <h3>S3 Opening Speeches &amp; Safety Slide</h3>
+              <p>Opening speeches from Season 3 alongside CDL’s Safety Slide and event partner banners.</p>
+            </div>
+            <a href="https://www.instagram.com/cambodiandebateleague/" target="_blank" rel="noopener noreferrer" class="btn btn-blue" style="align-self: flex-start;">
+              View on Instagram &nearr;
+            </a>
+          </article>
+
+          <article class="media-card">
+            <div>
+              <div class="photo-frame" style="margin-bottom: 1rem;">
+                <img src="images/s2-finals-reel.jpg" alt="S2 Finals and S1 Finals highlights on Instagram" />
+                <div class="photo-fallback">
+                  <span class="photo-fallback-title">S2 Finals &amp; S1 Finals</span>
+                  <span class="photo-fallback-file">images/s2-finals-reel.jpg</span>
+                </div>
+                <div class="photo-caption-pill">
+                  <span>S2 Finals • S1 Finals</span>
+                  <span class="pill-red">Instagram</span>
+                </div>
+              </div>
+              <div class="media-platform-tag">Instagram • cambodiandebateleague</div>
+              <h3>S2 Finals &amp; S1 Finals</h3>
+              <p>Finals coverage from Season 1 Open and Season 2 Schools Debate Championship.</p>
+            </div>
+            <a href="https://www.instagram.com/cambodiandebateleague/" target="_blank" rel="noopener noreferrer" class="btn btn-blue" style="align-self: flex-start;">
+              View on Instagram &nearr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         LEADERSHIP & STAFF + COLLAPSIBLE <details> PROPOSALS FOR 2027
+         ====================================================================== -->
+    <section id="team-vision" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Leadership &amp; Staff • Schools League 2027</span>
+          <h2 class="section-title">CDL Team &amp; 2027 Proposals</h2>
+          <p class="section-lead">
+            Youth-led organizers, international judges and trainers, and tournament volunteers driving CDL toward Schools League 2027.
+          </p>
+        </div>
+
+        <div class="staff-grid">
+          <article class="staff-card">
+            <span class="staff-badge">Leadership</span>
+            <h3>Youth-Led Non-Profit Team</h3>
+            <p>
+              Founded in 2023 and operating close to three years across 3 large debate tournaments to make debating in Cambodia accessible.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <span class="staff-badge" style="background: var(--red-100); color: var(--red-600);">Judges &amp; Trainers</span>
+            <h3>International Judges &amp; Trainers</h3>
+            <p>
+              Bringing international judges to Cambodia from Malaysia and the Philippines in Season 3 and having international trainers part of the team.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <span class="staff-badge">Volunteers</span>
+            <h3>110 Tournament Volunteers</h3>
+            <p>
+              50 volunteers in Season 1, 30 volunteers in Season 2, and 30 volunteers in Season 3 supporting debaters, judges, and venues.
+            </p>
+          </article>
+        </div>
+
+        <div class="proposals-wrapper">
+          <span class="eyebrow blue" style="margin-bottom: 0.5rem;">Proposed Ideas • Schools League 2027</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.6rem; color: var(--blue-900);">
+            Proposed Initiatives for Cambodian Debate League Schools League 2027
+          </h3>
+
+          <div class="proposals-list">
+            <details class="proposal-item" open>
+              <summary>
+                <span>01. Accessible Schools Debate Across Cambodia</span>
+                <span class="summary-plus">+</span>
+              </summary>
+              <p>
+                Expand Cambodian Debate League Schools League 2027 so more students and schools can participate in structured debate while keeping entry accessible.
+              </p>
+            </details>
+
+            <details class="proposal-item">
+              <summary>
+                <span>02. Regional &amp; International Mentorship</span>
+                <span class="summary-plus">+</span>
+              </summary>
+              <p>
+                Connect Cambodian students with regional and international debate platforms and include international trainers alongside local judges and mentors.
+              </p>
+            </details>
+
+            <details class="proposal-item">
+              <summary>
+                <span>03. Debate Scholarships &amp; Skill Growth</span>
+                <span class="summary-plus">+</span>
+              </summary>
+              <p>
+                Build on Season 3’s 12,200 USD in Debate Scholarships to help debaters strengthen critical thinking and effective communication.
+              </p>
+            </details>
+
+            <details class="proposal-item">
+              <summary>
+                <span>04. Charity Fundraising &amp; Community Impact</span>
+                <span class="summary-plus">+</span>
+              </summary>
+              <p>
+                Continue fundraising for charities and supporting underprivileged communities—building on over 8,800,000 ៛ donated across 3 seasons and 4 donations.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SPONSORS & REGISTRATION SECTION
+         ====================================================================== -->
+    <section class="partners-strip">
+      <div class="container" style="text-align: center;">
+        <span class="eyebrow blue">Partners • Seasons 1–3</span>
+        <h2 class="section-title" style="font-size: 2rem;">Sponsors &amp; Event Partners</h2>
+        <div class="partners-pills">
+          <span class="partner-pill">ZJTL</span>
+          <span class="partner-pill">VERSIT</span>
+          <span class="partner-pill khmer-sans">នគរវត្ត</span>
+          <span class="partner-pill">The Cambodia China Times <span class="khmer-sans">東中時報</span></span>
+          <span class="partner-pill">ALIS</span>
+          <span class="partner-pill">NextGen</span>
+          <span class="partner-pill">AUPP HIGH</span>
+          <span class="partner-pill">FOXCROFT</span>
+          <span class="partner-pill">FUNAN LAW OFFICE</span>
+          <span class="partner-pill">SpringBoard Education</span>
+          <span class="partner-pill">SocioLogic</span>
+          <span class="partner-pill">Manulife</span>
+          <span class="partner-pill">SEED</span>
+          <span class="partner-pill">KIMNIT</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="section-padding">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <span class="eyebrow on-dark">Schools League 2027</span>
+            <h2 class="section-title light">Get Involved With CDL</h2>
+            <p class="section-lead light" style="margin-bottom: 1.35rem;">
+              Register interest for the Cambodian Debate League Schools League 2027 as a school debate team, judge, volunteer, or partner.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.88rem; color: var(--white);">
+              <span>&#10003; Founded 2023</span>
+              <span>&#10003; Youth-Led Non-Profit</span>
+              <span>&#10003; Schools League 2027</span>
+            </div>
+          </div>
+
+          <form class="cta-form" action="#register" method="get">
+            <input type="text" name="name" placeholder="Name or School" required aria-label="Name or School" />
+            <input type="email" name="email" placeholder="Email Address" required aria-label="Email Address" />
+            <select name="role" aria-label="Role">
+              <option value="team">School Debate Team (2027)</option>
+              <option value="judge">Judge / Trainer</option>
+              <option value="volunteer">Volunteer</option>
+              <option value="partner">Partner / Sponsor</option>
+            </select>
+            <button type="submit" class="btn btn-red" style="width: 100%;">Submit Interest</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="brw-stripe-bar" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       FOOTER WITH LECTERN EMBLEM & LOCAL ASSET CHECKLIST
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom: 0.85rem;">
+            <div class="brand-lectern-wrap" style="width: 58px; height: 44px;" aria-hidden="true">
+              <img
+                src="images/cdl-lectern-logo.png"
+                alt="Cambodian Debate League Lectern Logo"
+                class="brand-lectern-img"
+                onerror="this.parentElement.classList.add('use-svg')"
+              />
+              <svg class="brand-lectern-svg" viewBox="0 0 96 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M35 29L32 15" stroke="#0A3161" stroke-width="2.4" stroke-linecap="round" />
+                <ellipse cx="30" cy="11.5" rx="6.2" ry="3.8" transform="rotate(-24 30 11.5)" fill="#0A3161" />
+                <polygon points="10,27 72,22 65,45 17,49" fill="#0A3161" />
+                <polygon points="12,33 70,28 67,40 15,44" fill="#C8102E" />
+                <line x1="12" y1="33" x2="70" y2="28" stroke="#FFFFFF" stroke-width="1.4" />
+                <line x1="15" y1="44" x2="67" y2="40" stroke="#FFFFFF" stroke-width="1.4" />
+                <polygon points="62,25.5 66,25 64,29" fill="#FFFFFF" />
+                <polygon points="27,48.5 56,46 53,54 29,56" fill="#C8102E" />
+                <polygon points="28,56 44,54.5 26,62" fill="#0A3161" />
+                <polygon points="28,56 44,54.5 46,59" fill="#C8102E" />
+              </svg>
+            </div>
+            <span class="brand-title">Cambodian Debate League</span>
+          </div>
+          <p style="font-size: 0.86rem; max-width: 330px;">
+            Youth-led, non-profit organization hosting debate competitions that empower young voices across Cambodia. Founded in 2023.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="#missions">Missions &amp; Charity</a></li>
+            <li><a href="#track-record">Track Record</a></li>
+            <li><a href="#media">Media &amp; Reels</a></li>
+            <li><a href="#team-vision">Team &amp; 2027</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Media Channels</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/cambodiandebateleague/" target="_blank" rel="noopener noreferrer">Instagram (cambodiandebateleague)</a></li>
+            <li><a href="https://www.youtube.com/results?search_query=Cambodian+Debate+League+Open+Season+3+Open+Finals" target="_blank" rel="noopener noreferrer">YouTube (Open Season 3 Open Finals)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 11 <img> Photo Slots + Lectern Logo Reference -->
+      <div class="asset-reference">
+        <h5>Local <code>images/</code> Folder Checklist (11 Photo Slots + Lectern Emblem)</h5>
+        <p>
+          Place extracted images in an <code>images/</code> folder next to <code>index.html</code> using these exact filenames:
+        </p>
+        <ul class="asset-list">
+          <li><code>images/cdl-lectern-logo.png</code> (Lectern Emblem)</li>
+          <li><code>images/hero-debate-prep.jpg</code> (1/11)</li>
+          <li><code>images/s1-champions.jpg</code> (2/11)</li>
+          <li><code>images/s1-runnerup.jpg</code> (3/11)</li>
+          <li><code>images/s2-champions.jpg</code> (4/11)</li>
+          <li><code>images/s2-runnerup.jpg</code> (5/11)</li>
+          <li><code>images/s3-novice-champions.jpg</code> (6/11)</li>
+          <li><code>images/s3-novice-runnerup.jpg</code> (7/11)</li>
+          <li><code>images/s3-open-champions.jpg</code> (8/11)</li>
+          <li><code>images/s3-open-runnerup.jpg</code> (9/11)</li>
+          <li><code>images/s3-youtube-finals.jpg</code> (10/11)</li>
+          <li><code>images/s3-opening-speech.jpg</code> (11/11)</li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; Cambodian Debate League • Founded 2023</span>
+        <span class="khmer-sans">សម្ព័ន្ធជជែកដេញដោលកម្ពុជា • Schools League 2027</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
